@@ -28,7 +28,7 @@
 
 - **Antigravity CLI (`agy`)** `1.1.0` 或更高版本（已在 `1.5.15` 实测验证）
 - **Node.js 18+**（零运行时依赖，无需 `npm install`；`hooks/status-line.sh` 会自动在 `PATH` 及 nvm / fnm / Volta / mise / asdf / nodenv / n / Homebrew 路径下定位 Node）
-- **macOS / Linux**
+- **macOS / Linux / Windows (PowerShell)**
 - 如需显示图标，终端字体需包含 Nerd Font 字形；若未安装 Nerd Font，将配置中的 `"show_icons"` 设为 `false` 即可切换为纯文本模式
 
 ---
@@ -49,6 +49,20 @@ cd agy-cli-statusline
 
 ```text
 /statusline ~/.gemini/config/plugins/agy-cli-statusline/hooks/status-line.sh
+```
+
+**Windows (PowerShell)：**
+
+```powershell
+git clone https://github.com/mawwalker/agy-cli-statusline.git
+cd agy-cli-statusline
+.\scripts\install-local.ps1
+```
+
+脚本会在打包时自动生成 Windows 入口 `hooks\status-line.cmd`，安装完成后按提示在 `agy` 中执行：
+
+```text
+/statusline C:\Users\<你的用户名>\.gemini\config\plugins\agy-cli-statusline\hooks\status-line.cmd
 ```
 
 ### 方式二：原地覆盖已有 `agy-hud` 插件

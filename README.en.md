@@ -28,7 +28,7 @@ An enhanced **Antigravity CLI (`agy`) status-line HUD plugin** adding **cumulati
 
 - **Antigravity CLI (`agy`)** `1.1.0+` (verified on `1.5.15`)
 - **Node.js 18+** (zero runtime npm dependencies; `hooks/status-line.sh` automatically discovers Node across `PATH`, nvm, fnm, Volta, mise, asdf, nodenv, n, and Homebrew)
-- **macOS / Linux**
+- **macOS / Linux / Windows (PowerShell)**
 - Optional Nerd Font for icons (set `"show_icons": false` for plain text)
 
 ---
@@ -47,6 +47,20 @@ Then activate it inside `agy`:
 
 ```text
 /statusline ~/.gemini/config/plugins/agy-cli-statusline/hooks/status-line.sh
+```
+
+**Windows (PowerShell):**
+
+```powershell
+git clone https://github.com/mawwalker/agy-cli-statusline.git
+cd agy-cli-statusline
+.\scripts\install-local.ps1
+```
+
+The script generates a Windows wrapper (`hooks\status-line.cmd`) during staging. After installation, activate it inside `agy`:
+
+```text
+/statusline C:\Users\<your-username>\.gemini\config\plugins\agy-cli-statusline\hooks\status-line.cmd
 ```
 
 ### Or Drop-In Replace an Existing `agy-hud` Bundle
